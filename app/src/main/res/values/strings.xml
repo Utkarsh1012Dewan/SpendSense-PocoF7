@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SpendSense</string>
+    <string name="listener_service_label">SpendSense (Google Messages Only)</string>
+</resources>
